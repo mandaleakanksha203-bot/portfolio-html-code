@@ -1,0 +1,26 @@
+<!Doctype html>
+<html>
+	<head>
+		<title>Inline CSS Demo</title>
+	</head>
+	<body style="background-color: #cde6e7;">
+		<h1 style="color:hwb(248 0% 54%);">Good Afternoon, Dear</h1>
+		<br><br>
+		<h1 style="color:darkblue;">Ready to build knowledge somthing awesome?</h1>
+
+		Select Skill You want to learn:
+        <select>
+        <option disable selected>Skill</option>
+        <option>Cloud Computing </option>
+        <option>Java Developer </option>
+        <option>AI & Machine Learning</option>
+        <option>Automobile</option>
+        <option>Data Analytics</option>
+        <option>UI & UX</option>
+        <option>Web And Mobile Development</option>
+        <option>Cyber Security/option>
+        <option>QA & Test Engineering</option>
+        <option>Embedded and System Engineering</option>
+        </select>
+	</body>
+</html>
